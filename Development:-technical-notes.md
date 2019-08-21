@@ -1,4 +1,4 @@
-# Developments: technical notes
+# Development: technical notes
 
 ## Backend architecture
 * The architecture of the code implementing core game logic must be as clean as possible and flexible enough for extensions.
