@@ -1,3 +1,7 @@
 Welcome to the Game of Twilights wiki!
 
-[2019-08-20 23:06] This is the home page. Later there will be more.
+The current wiki includes pages for:
+* Technical notes for development
+* Roadmap draft
+* F.A.Q.
+* Miscellaneous ideas
