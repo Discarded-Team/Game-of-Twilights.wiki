@@ -57,9 +57,10 @@ Ships can only be moved from systems that have not been already activated by the
 *	Do not pass through systems, containing movement ban sources of any kind (such as, for example, presence of another player’s ships)
 
 If a ship with unused capacity passes a system, locating fighters or ground forces, the player will be offered to load them onboard. If he agrees, he will see a loading menu.   
-•It’s possible to pick those units up even in the active system – for example, to lift ground forces from planets into the space area.  
-•Units onboard cannot disembark while passing a system. Units marked to upload in one system are treated fixated for other systems’ loading menus, until their loading is cancelled.  
->>As ground forces can only be dropped through the Invasion, not Movement step, it’s easier to say, that no units can be dropped through the Movement step; they can be only uploaded into carriers.  
+• It’s possible to pick those units up even in the active system – for example, to lift ground forces from planets into the space area.  
+• Units onboard cannot disembark while passing a system. Units marked to upload in one system are treated fixated for other systems’ loading menus, until their loading is cancelled.  
+>As ground forces can only be dropped through the Invasion, not Movement step, it’s easier to say, that no units can be dropped through the Movement step; they can be only uploaded into carriers.  
+
 IMPORTANT: transported units remain assigned to their carrier until it reaches the active system; thus, they are connected for purposes of all effects, applying on passage (such as Gravity Rift, for example). However, as soon as the carrier reaches its destination, they are not connected anymore, they just co-exist in the system’s space area. This means, that these units can survive, if their carrier is shot by a space cannon, and they can even be assigned these hits instead of the carrier.  
 Nevertheless, space cannon applies at the end of Movement step, before any combat begins, so, given that it destroys a carrier, ground forces and fighters in the space area also can be destroyed, if they exceed total capacity in the active system.  
 •All ships move simultaneously; the player must announce al his ships moves before any of them moves.
@@ -155,12 +156,13 @@ the start of combat,” it can be resolved at the start of each combat.
 
 ## Agenda Phase
 ... If game effects allow the player to cast additional votes, they can only be cast for the option for which he voted. If game effects prohibit a player from voting, he cannot cast votes using any game effects.
->> This means: The player is invited to exhaust any of his planets in order to use their votes; after that, he must choose the option for which he is voting. In this case, it is recorded that the player voted for this option, and for the option the total votes for it are recorded. Any effects that add votes that the player applies automatically add votes to his chosen option.
->> If a player has not cast a single vote, he cannot choose an option to vote and is considered abstaining. Any effects that add votes are not available for abstaining players.  
+>This means: The player is invited to exhaust any of his planets in order to use their votes; after that, he must choose the option for which he is voting. In this case, it is recorded that the player voted for this option, and for the option the total votes for it are recorded. Any effects that add votes that the player applies automatically add votes to his chosen option.  
+If a player has not cast a single vote, he cannot choose an option to vote and is considered abstaining. Any effects that add votes are not available for abstaining players.  
+
 The speaker chooses the outcome if there is a tie for options with the maximum amount of votes, or if no votes were cast for any option.  
 If the effects require the player to predict the voting outcome, the prediction should be made after the opening of the agenda, but before any of the players cast votes.
->> Perhaps this means that after the opening of the agenda, there must be some timing window allowing to play a card that puts the player in the predictor mode? (see cards)
->> In any case, the mechanics should provide an option in which the player predicts the outcome of the agenda, rather than voting.
+>Perhaps this means that after the opening of the agenda, there must be some timing window allowing to play a card that puts the player in the predictor mode? (see cards)  
+In any case, the mechanics should provide an option in which the player predicts the outcome of the agenda, rather than voting.
 
 ## Anomalies
 Gravity Rift: for a ship leaving a gravity rift, a die is thrown right before it leaves the system. In accordance with the current version of the rules, the term “removed from the board” instead of “destroyed” is applied to the ship absorbed by the rift and the units transported by it.
@@ -174,7 +176,7 @@ Gravity Rift: for a ship leaving a gravity rift, a die is thrown right before it
 
 ## Attach
 If the card is attached to a planet card, it remains with this card and passes between the players zones along with the planet card. In those cases, the attached card keeps its readied/exhausted state.
->> Planet cards must exist as certain objects, and attached cards accompany them. When a planet card enters the player’s game zone, the player’s game zone receives a link to the planet card object, giving him access to it, as well as reflecting belonging in the interface. A planet as an object has a link to its planet card.
+>Planet cards must exist as certain objects, and attached cards accompany them. When a planet card enters the player’s game zone, the player’s game zone receives a link to the planet card object, giving him access to it, as well as reflecting belonging in the interface. A planet as an object has a link to its planet card.
 
 ## Attributes
 *__Capacity:__* combined capacity of all player’s ships in the system’s space area limits the number of fighters/ground forces that can exist there. Exceeding this value leads to instant destruction of excessing units according to the players decision at any moment, excluding during combat.
@@ -186,7 +188,8 @@ If a player should gain a command token, but has no command tokens in his reserv
 
 ## Commodities and Trade Goods
 Players can trade their commodities before applying an effect causing its replenishment.
->>It means, that, while an effect allows a player some sort of interface, inviting to approve its application, this interface does not prevent the player from making transactions.  
+>It means, that, while an effect allows a player some sort of interface, inviting to approve its application, this interface does not prevent the player from making transactions.  
+
 In any situation, causing commodities to pass prom one player to another, with no regard to the reason, those commodities turn into trade goods.  
 Trade goods can be used at any times:
 *	Instead of 1 resources
@@ -196,7 +199,7 @@ Trade goods can be used at any times:
 ## Components Limitation
 Number of control tokens, fighters and infantry available for players is considered infinite..  
 If a card deck is depleted, discard pile shuffles and forms a new deck.
->>Obviously, the game should have some ‘discard’ area, where cards can locate as well as in decks and on hands. Discarded and used cards move there, not being deleted from the game.
+>Obviously, the game should have some ‘discard’ area, where cards can locate as well as in decks and on hands. Discarded and used cards move there, not being deleted from the game.
 
 ## Control
 A player loses his control over a planet, when it contains none of his units and at least one unit of another player. In this case, a player who placed his unit on the planet gains control over it.  
@@ -204,7 +207,7 @@ During the tactical action sequence control is determined between Invasion and P
 
 ## Custodians token
 A player who has removed the custodians token from Mekatol Rex is required to land at least 1 ground forces unit on it. A player who is unable to land at least 1 unit cannot remove the custodians token from Mekatol Rex.
->> The player who activated Mekatol-Rex, after the move step, is invited to remove the custodians token only if at least 1 unit of his ground forces is in the system. If this is done, the landing menu will open, which cannot be cancelled, while 1 ground forces unit will be ‘freeze’ as a landing. This should be framed as an intervention of the Mecatol-Rex rule into standard commiting mechanics.
+>The player who activated Mekatol-Rex, after the move step, is invited to remove the custodians token only if at least 1 unit of his ground forces is in the system. If this is done, the landing menu will open, which cannot be cancelled, while 1 ground forces unit will be ‘freeze’ as a landing. This should be framed as an intervention of the Mecatol-Rex rule into standard commiting mechanics.
 
 ## Deals and Transactions
 Players can make deals at any time regardless of being neighbors. Only transactions, that can be parts of these deals, are restricted by the rules. 
@@ -256,9 +259,10 @@ removed from play.
 
 ## Fleet Pool
 In accordance with the basic rules: the number of tokens in the fleet reserve limits the number of ships in orbit, except for fighters.
->> The fact that improved fighters can occupy fleet points, as well as their ability to exist out of storage, is considered as a modification of the basic rules.  
+>The fact that improved fighters can occupy fleet points, as well as their ability to exist out of storage, is considered as a modification of the basic rules.
+
 Ships passing through the system do not count against fleet points.
->> Probably, they don’t need to “register” in this system at all: only mark their passage to be able to load fighters/ground forces, or interact with the effects of the systems.
+>Probably, they don’t need to “register” in this system at all: only mark their passage to be able to load fighters/ground forces, or interact with the effects of the systems.
 
 ## Modifier
 Described as a category of effects: they contain a numerical value that changes a value of the attribute or result of a roll, depending on what it is applied to. Open with the word “Apply”.
@@ -411,13 +415,12 @@ __A:__ Yes. For example, a promissory note with “At the start of your
 turn:” timing may be immediately played if the transaction occurred
 within the “start of turn” timing window.
 
->> Timing Windows are one of the key concepts that need to be implemented in game mechanics. This means that each of these windows has a finite, non-instant, duration, starting after a certain event and continuing up to the other of them. This is necessary so that players have time to play cards related to certain timing windows. The sequence of "windows", obviously, should be non-linear, because various windows and window chains can be included into it by applying various effects.
->> Each step must have a certain minimum duration, before the expiration of which it is impossible to go to the next one, so that a non-active player has the opportunity to play a card, even if the active player does not want it. Or, perhaps, the players may have “leverage” to delay a certain phase, which they can secretly press before this phase begins. Only with the onset of this phase will it become known that player N holds phase X, not allowing it to proceed to the next.
->> Perhaps both mechanics have the right to coexist.
+>Timing Windows are one of the key concepts that need to be implemented in game mechanics. This means that each of these windows has a finite, non-instant, duration, starting after a certain event and continuing up to the other of them. This is necessary so that players have time to play cards related to certain timing windows. The sequence of "windows", obviously, should be non-linear, because various windows and window chains can be included into it by applying various effects.  
+ Each step must have a certain minimum duration, before the expiration of which it is impossible to go to the next one, so that a non-active player has the opportunity to play a card, even if the active player does not want it. Or, perhaps, the players may have “leverage” to delay a certain phase, which they can secretly press before this phase begins. Only with the onset of this phase will it become known that player N holds phase X, not allowing it to proceed to the next.  
+ Perhaps both mechanics have the right to coexist.
 
+>Rules Modules: the "modularity" of rules is one of the characteristic features of, perhaps, all games made by FFG, and for the natural construction of the program and adaptability to possible add-ons, it must be supported. Some basic mechanics are defined, which are quite simple, visible and understandable by themselves: these mechanics are formalized into fundamental modules. The basic rules consist of several fundamental modules responsible for various fundamental aspects of the gameplay. Advanced rules contain effects, designed as modules, which in certain situations are added to the basic rules and modify them. In addition, the game has a huge number of rules represented by cards, and, by definition, having priority, higher than the rules from the Rules Reference.  
+General principle: the most basic rule modules are used by default. Upon the occurrence of certain conditions (as a rule, due to the presence of certain cards or their combinations), or by the will of the player, modules that modify the basic rules or add/cancel some sequence of effects can be “docked” to them. The appearance of these modules may open the possibility for docking new additional rules to them. Each such effect adds a new time window (or a whole sequence of windows) to the time sequence, primarily related to the application of this effect. Adding modules should support complex multi-layer constructions and their subsequent “decryption” (application), be flexible and reversible: some cards work instantly, canceling any other rule.
 
->> Rules Modules: the "modularity" of rules is one of the characteristic features of, perhaps, all games made by FFG, and for the natural construction of the program and adaptability to possible add-ons, it must be supported. Some basic mechanics are defined, which are quite simple, visible and understandable by themselves: these mechanics are formalized into fundamental modules. The basic rules consist of several fundamental modules responsible for various fundamental aspects of the gameplay. Advanced rules contain effects, designed as modules, which in certain situations are added to the basic rules and modify them. In addition, the game has a huge number of rules represented by cards, and, by definition, having priority, higher than the rules from the Rules Reference.
->> General principle: the most basic rule modules are used by default. Upon the occurrence of certain conditions (as a rule, due to the presence of certain cards or their combinations), or by the will of the player, modules that modify the basic rules or add/cancel some sequence of effects can be “docked” to them. The appearance of these modules may open the possibility for docking new additional rules to them. Each such effect adds a new time window (or a whole sequence of windows) to the time sequence, primarily related to the application of this effect. Adding modules should support complex multi-layer constructions and their subsequent “decryption” (application), be flexible and reversible: some cards work instantly, canceling any other rule.
-
->> Wording Issues: “wording” is another key feature of the FFG card system that is directly related to the module language. All phases and actions have specific names, cards - their own name and some categories, all the effects of the rules are described in some terms, which are "keywords". In addition to the fact that words describe the logic of what is happening, they serve as “gateways” through which the rule modules are joined to each other, since the basis for attaching a rule is the presence of an effect or situation described in certain terms.
->> Will the keywords in the cards be written in words or in the form of certain codes, they must be presented in any case, otherwise the logic will not be able to independently find links to determine applicability and applicate.
+>Wording Issues: “wording” is another key feature of the FFG card system that is directly related to the module language. All phases and actions have specific names, cards - their own name and some categories, all the effects of the rules are described in some terms, which are "keywords". In addition to the fact that words describe the logic of what is happening, they serve as “gateways” through which the rule modules are joined to each other, since the basis for attaching a rule is the presence of an effect or situation described in certain terms.  
+Will the keywords in the cards be written in words or in the form of certain codes, they must be presented in any case, otherwise the logic will not be able to independently find links to determine applicability and applicate.
