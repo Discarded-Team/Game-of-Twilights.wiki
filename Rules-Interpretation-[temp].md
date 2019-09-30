@@ -123,194 +123,194 @@ Looks like planets are being readied twice per round: it means, that each player
 
 # From Rules Reference:
 
-TIMING
+## TIMING
 1.12 If the timing of an ability uses the word “before” or “after,” the
 ability’s effect occurs immediately before or after the described
 timing event, respectively.
-• For example, if an ability is resolved “after a ship is
+* For example, if an ability is resolved “after a ship is
 destroyed,” the ability must be resolved as soon as the ship
 is destroyed and not later during that turn or round.
-• After the last round of a combat, abilities that occur “after
+* After the last round of a combat, abilities that occur “after
 a round of combat” and “after combat ends” occur during
 the same timing window. Likewise, at the start of the first
 round of combat, abilities that occur “at the start of combat”
 and “at the start of a round of combat” occur during the
 same timing window. The order of resolution for these
-abilities follows the rules established in the timing section.
+abilities follows the rules established in the timing section.  
 1.13 If the timing of an ability uses the word “when,” the ability’s
 effect occurs at the moment of the described timing event.
-• Such an ability typically modifies or replaces the timing
-event in some way.
+* Such an ability typically modifies or replaces the timing
+event in some way.  
 1.14 Effects that occur “when” an event happens take priority over
-effects that occur “after” an event happens.
+effects that occur “after” an event happens.  
 1.15 If an ability uses the word “then,” a player must resolve the
 effect that occurs before the word “then” or he cannot resolve
-the effect that occurs after the word “then.”
+the effect that occurs after the word “then”.  
 1.16 Each ability can be resolved once for each occurrence of that
 ability’s timing event. For example, if an ability is resolved “At
 the start of combat,” it can be resolved at the start of each combat.
 
-Action Cards
+## Action Cards
 …Players cannot play two cards with the same name in the same timing window to affect single unit ore game effect. Cards being denied are not considered being played.
 
-Agenda Phase
+## Agenda Phase
 ... If game effects allow the player to cast additional votes, they can only be cast for the option for which he voted. If game effects prohibit a player from voting, he cannot cast votes using any game effects.
 >> This means: The player is invited to exhaust any of his planets in order to use their votes; after that, he must choose the option for which he is voting. In this case, it is recorded that the player voted for this option, and for the option the total votes for it are recorded. Any effects that add votes that the player applies automatically add votes to his chosen option.
->> If a player has not cast a single vote, he cannot choose an option to vote and is considered abstaining. Any effects that add votes are not available for abstaining players.
-The speaker chooses the outcome if there is a tie for options with the maximum amount of votes, or if no votes were cast for any option.
+>> If a player has not cast a single vote, he cannot choose an option to vote and is considered abstaining. Any effects that add votes are not available for abstaining players.  
+The speaker chooses the outcome if there is a tie for options with the maximum amount of votes, or if no votes were cast for any option.  
 If the effects require the player to predict the voting outcome, the prediction should be made after the opening of the agenda, but before any of the players cast votes.
 >> Perhaps this means that after the opening of the agenda, there must be some timing window allowing to play a card that puts the player in the predictor mode? (see cards)
 >> In any case, the mechanics should provide an option in which the player predicts the outcome of the agenda, rather than voting.
 
-Anomalies
+## Anomalies
 Gravity Rift: for a ship leaving a gravity rift, a die is thrown right before it leaves the system. In accordance with the current version of the rules, the term “removed from the board” instead of “destroyed” is applied to the ship absorbed by the rift and the units transported by it.
 
-Unit Abilities
-Anti-firing barrage occurs in the corresponding phase of the 1st round of combat. Its roll is called the “anti-fighter barrage roll” and is performed simultaneously by both sides. Effects modifying the results of a combat roll do not affect it. Damage is assigned only to fighters in the active system.
-Bombardment - applies at the bombardment step the Invasion. Damage is received only by the ground forces of the defender.
-Planetary shield prohibits the use of bombardment against the planet on which it is located; it does not protect against effects of other kind affecting the planet. If units with a planetary shield “are considered to have no planetary shield” (for example, due to the presence of the War Sun), effects associated with the planetary shield, such as “Magen Defense Grid”, cannot be applied.
-Space cannon: a player capable of using a space cannon in an active system can do this at the end of a move step, regardless of whether any ships were moved into the system. Application begins with the active player and then in the initiative order. A player who is not active is required to select ships of the active player as his target.
-Sustain Damage: Using this ability is not considered to be taking damage; damage is canceled at the cost of the unit becoming damaged. A player can use "sustain damage" ability of their units before starting to assign hits. A unit can use the ability to cancel a hit assigned directly to it. A unit can use the ability to cancel hits made by a roll or effect of any kind, provided that the hit can be assigned to it.
+## Unit Abilities
+*__Anti-firing barrage__* occurs in the corresponding phase of the 1st round of combat. Its roll is called the “anti-fighter barrage roll” and is performed simultaneously by both sides. Effects modifying the results of a combat roll do not affect it. Damage is assigned only to fighters in the active system.  
+*__Bombardment_* - applies at the bombardment step the Invasion. Damage is received only by the ground forces of the defender.  
+*__Planetary shield__* prohibits the use of bombardment against the planet on which it is located; it does not protect against effects of other kind affecting the planet. If units with a planetary shield “are considered to have no planetary shield” (for example, due to the presence of the War Sun), effects associated with the planetary shield, such as “Magen Defense Grid”, cannot be applied.  
+*__Space cannon:__* a player capable of using a space cannon in an active system can do this at the end of a move step, regardless of whether any ships were moved into the system. Application begins with the active player and then in the initiative order. A player who is not active is required to select ships of the active player as his target.  
+*__Sustain Damage:__* Using this ability is not considered to be taking damage; damage is canceled at the cost of the unit becoming damaged. A player can use "sustain damage" ability of their units before starting to assign hits. A unit can use the ability to cancel a hit assigned directly to it. A unit can use the ability to cancel hits made by a roll or effect of any kind, provided that the hit can be assigned to it.
 
-Attach
+## Attach
 If the card is attached to a planet card, it remains with this card and passes between the players zones along with the planet card. In those cases, the attached card keeps its readied/exhausted state.
 >> Planet cards must exist as certain objects, and attached cards accompany them. When a planet card enters the player’s game zone, the player’s game zone receives a link to the planet card object, giving him access to it, as well as reflecting belonging in the interface. A planet as an object has a link to its planet card.
 
-Attributes
-Capacity: combined capacity of all player’s ships in the system’s space area limits the number of fighters/ground forces that can exist there. Exceeding this value leads to instant destruction of excessing units according to the players decision at any moment, excluding during combat.
-Combat: standard record of this attribute should have form X(Y), where omission of Y is treated as Y=1.
+## Attributes
+*__Capacity:__* combined capacity of all player’s ships in the system’s space area limits the number of fighters/ground forces that can exist there. Exceeding this value leads to instant destruction of excessing units according to the players decision at any moment, excluding during combat.
+*__Combat:__* standard record of this attribute should have form X(Y), where omission of Y is treated as Y=1.
 
 
-Command Tokens
+## Command Tokens
 If a player should gain a command token, but has no command tokens in his reserve, he cannot gain this token. If a player is instructed to place a command token from his reserve into a system, but he has no command tokens in his reserve, he has to take this token from one of his command pools, unless the target system already contains his command token. If a player is instructed to place a command token into a system already containing his command token, this token is placed into reserve instead, but all the effects of placing a command token into a system still trigger.
 
-Commodities and Trade Goods
+## Commodities and Trade Goods
 Players can trade their commodities before applying an effect causing its replenishment.
->>It means, that, while an effect allows a player some sort of interface, inviting to approve its application, this interface does not prevent the player from making transactions.
-In any situation, causing commodities to pass prom one player to another, with no regard to the reason, those commodities turn into trade goods.
+>>It means, that, while an effect allows a player some sort of interface, inviting to approve its application, this interface does not prevent the player from making transactions.  
+In any situation, causing commodities to pass prom one player to another, with no regard to the reason, those commodities turn into trade goods.  
 Trade goods can be used at any times:
-•	Instead of 1 resources
-•	Instead of 1 influence (excluding agenda phase)
-•	For any purposes, requiring pay by trade goods
+*	Instead of 1 resources
+*	Instead of 1 influence (excluding agenda phase)
+*	For any purposes, requiring pay by trade goods
 
-Components Limitation
-Number of control tokens, fighters and infantry available for players is considered infinite..
+## Components Limitation
+Number of control tokens, fighters and infantry available for players is considered infinite..  
 If a card deck is depleted, discard pile shuffles and forms a new deck.
 >>Obviously, the game should have some ‘discard’ area, where cards can locate as well as in decks and on hands. Discarded and used cards move there, not being deleted from the game.
 
-Control
-A player loses his control over a planet, when it contains none of his units and at least one unit of another player. In this case, a player who placed his unit on the planet gains control over it.
+## Control
+A player loses his control over a planet, when it contains none of his units and at least one unit of another player. In this case, a player who placed his unit on the planet gains control over it.  
 During the tactical action sequence control is determined between Invasion and Production steps.
 
-Custodians token
+## Custodians token
 A player who has removed the custodians token from Mekatol Rex is required to land at least 1 ground forces unit on it. A player who is unable to land at least 1 unit cannot remove the custodians token from Mekatol Rex.
 >> The player who activated Mekatol-Rex, after the move step, is invited to remove the custodians token only if at least 1 unit of his ground forces is in the system. If this is done, the landing menu will open, which cannot be cancelled, while 1 ground forces unit will be ‘freeze’ as a landing. This should be framed as an intervention of the Mecatol-Rex rule into standard commiting mechanics.
 
-Deals and Transactions
+## Deals and Transactions
 Players can make deals at any time regardless of being neighbors. Only transactions, that can be parts of these deals, are restricted by the rules. 
 
-ELIMINATION
-A player who is eliminated is no longer part of the game.
-31.1 A player is eliminated when he meets all of the following three
+## ELIMINATION
+A player who is eliminated is no longer part of the game. 
+31.1 A player is eliminated when he meets __all__ of the following three
 conditions:
-• The player has no ground forces on the game board.
-• The player has no unit that has “Production.”
-• The player does not control any planets.
+* The player has no ground forces on the game board.
+* The player has no unit that has “Production.”
+* The player does not control any planets.  
 31.2 When a player becomes eliminated, all of the units, command
 tokens, control tokens, promissory notes, technologies,
 command sheets, as well as the faction sheet that matches his
 faction or color are returned to the game box, including those in
-his reinforcements.
+his reinforcements.  
 31.3 When a player becomes eliminated, all agenda cards he owns
-are discarded.
+are discarded.  
 31.4 When a player becomes eliminated, each promissory note he
 has that matches another player’s faction or color is returned to
-that player.
-• Promissory notes that match the eliminated player are
-returned to the game box, even if another player has them.
+that player.  
+* Promissory notes that match the eliminated player are
+returned to the game box, even if another player has them.  
 31.5 When a player becomes eliminated, all action cards in his hand
-are discarded.
+are discarded.  
 31.6 When a player becomes eliminated, his strategy cards are
 returned to the common play area whether they have been
-exhausted or not.
+exhausted or not.  
 31.7 When a player becomes eliminated, his secret objectives are
 shuffled back into the secret objective deck whether they have
-been completed or not.
+been completed or not.  
 31.8 If the speaker becomes eliminated, the speaker token passes to
-the player to his left.
+the player to his left.  
 31.9 If a game that started with five or more players becomes a game
 with four or fewer players due to elimination, the players continue
-to select only one strategy card during the strategy phase.
+to select only one strategy card during the strategy phase.  
 31.10 When players are eliminated, faction-specific tokens interact
 with the game as follows:
-• If a player becomes eliminated and the Nekro Virus’
+* If a player becomes eliminated and the Nekro Virus’
 assimilator “X” or assimilator “Y” token is placed on one of
 his faction technologies, that technology remains in play.
-• If the Ghost of Creuss player becomes eliminated, his
+* If the Ghost of Creuss player becomes eliminated, his
 wormhole tokens remain on the game board for the
 remainder of the game.
-• If the Naalu player becomes eliminated while another player
+* If the Naalu player becomes eliminated while another player
 has the Naalu player’s “0” token, that token remains with its
 current player until the end of the status phase, and then it is
 removed from play.
 
-Fleet Pool
+## Fleet Pool
 In accordance with the basic rules: the number of tokens in the fleet reserve limits the number of ships in orbit, except for fighters.
->> The fact that improved fighters can occupy fleet points, as well as their ability to exist out of storage, is considered as a modification of the basic rules.
+>> The fact that improved fighters can occupy fleet points, as well as their ability to exist out of storage, is considered as a modification of the basic rules.  
 Ships passing through the system do not count against fleet points.
 >> Probably, they don’t need to “register” in this system at all: only mark their passage to be able to load fighters/ground forces, or interact with the effects of the systems.
 
-Modifier
+## Modifier
 Described as a category of effects: they contain a numerical value that changes a value of the attribute or result of a roll, depending on what it is applied to. Open with the word “Apply”.
 
-Movement
-A ship cannot leave a previously activated system, but can exit the system that is currently active and return to it if its speed allows.
+## Movement
+A ship cannot leave a previously activated system, but can exit the system that is currently active and return to it if its speed allows.  
 The player announces which ships are moving before any of the ships moves. Ships arrive in the active system at the same time.
-* If the unit is moved by a certain ability, and not in the order of tactical action, the players are completely guided by the text of this ability. Any effect leading to the movement of the ship allows it to select and transport units, as in the Movement step of a tactical action.
+• If the unit is moved by a certain ability, and not in the order of tactical action, the players are completely guided by the text of this ability. Any effect leading to the movement of the ship allows it to select and transport units, as in the Movement step of a tactical action.
 
-Neighbors
-A player is a neighbor to the ghosts of Creuss if their ability makes different wormholes adjacent from the point of view of the ghosts of Creuss.
+## Neighbors
+A player is a neighbor to the ghosts of Creuss if their ability makes different wormholes adjacent from the point of view of the ghosts of Creuss.  
 IMPORTANT: In general, the status of “neighbors” is always mutual: If the abilities and effects of one player allow him to consider certain systems as adjacent, making the second player his “neighbor”, he is also a neighbor for this player, even if for the second player these systems are not adjacent, as long as the effect allowing to the first player to consider the system adjacent is valid.
 
-Objectives
-A player can score any number of objectives during the action phase, however, he can only score one objective during or after each battle.
+## Objectives
+A player can score any number of objectives during the action phase, however, he can only score one objective during or after each battle.  
 If the task requires to “destroy” the unit of another player, this can be done by producing hits, or using any ability that uses the term “destroy” (abilities and rules that use the terms “remove from the board” or “move to reserve” do not provide such opportunities) .
 
-Opponent
+## Opponent
 During any combat - another player with units involved in the combat at its beginning. A player who does not have such units at the beginning of the combat is not an opponent.
 
-Promissory Notes
+## Promissory Notes
 Promissory notes that are placed into the player’s zone cannot be traded.
 
-REROLLS
-Some game effects instruct a player to reroll dice.
+## REROLLS
+Some game effects instruct a player to reroll dice.  
 63.1 When a die is rerolled, its new result is used instead of its
-previous result.
+previous result.  
 63.2 The same ability cannot be used to reroll the same die multiple
-times, but multiple abilities can be used to reroll a single die.
+times, but multiple abilities can be used to reroll a single die.  
 63.3 Die rerolls must occur immediately after rolling the dice, before
 other abilities or dice rolls are resolved.
 
-Space Combat
-STEP 2—ANNOUNCE RETREATS: Each player may
+## Space Combat
+__STEP 2—ANNOUNCE RETREATS:__ Each player may
 announce a retreat, beginning with the defender.
-• A retreat does not occur immediately; the units retreat
+* A retreat does not occur immediately; the units retreat
 during the “Retreat” step.
-• If the defender announces a retreat, the attacker cannot
+* If the defender announces a retreat, the attacker cannot
 announce a retreat during that combat round.
-• A player cannot announce a retreat if there is not at least
+* A player cannot announce a retreat if there is not at least
 one eligible system to retreat to.
-• If a player wishes to retreat with any of his ground forces
+* If a player wishes to retreat with any of his ground forces
 that are on planets he controls in the active system, he may
 place those units in the space area of the active system
-during this step.
+during this step.  
 67.5 STEP 3—ROLL DICE: Each player rolls one die for each ship
 he has in the active system; this is called a combat roll. If a
 unit’s combat roll produces a result that is equal to or greater
 than that unit’s combat value, that result produces a hit.
-• If a unit’s combat value contains two or more burst icons,
+* If a unit’s combat value contains two or more burst icons,
 the player rolls one die for each burst icon instead.
-• If a player has ships that have different combat values in the
+* If a player has ships that have different combat values in the
 active system, he rolls these dice separately.
 -- First, he should roll all dice for his units with a combat
 value of “1.” Then, he should roll all dice for his units with
@@ -327,87 +327,87 @@ wants to use an ability to reroll those dice before making
 a combat roll for his destroyers.
 -- The attacker makes all of his combat rolls during this
 step before the defender. This procedure is important for
-abilities that allow a player to reroll an opponent’s die.
+abilities that allow a player to reroll an opponent’s die.  
 67.6 STEP 4—ASSIGN HITS: Each player must choose and destroy
 one of his ships in the active system for each hit his opponent
 produced.
-• Before assigning hits, players may use their units’ “Sustain
+* Before assigning hits, players may use their units’ “Sustain
 Damage” abilities to cancel hits.
-• When a unit is destroyed, the player who controls that
+*  When a unit is destroyed, the player who controls that
 unit removes it from the board and places it in his
-reinforcements.
+reinforcements.  
 67.7 STEP 5—RETREAT: If a player announced a retreat during the
 first step of a combat, and there is still an eligible system for his
 units to retreat to, he must retreat.
-• If a player announced a retreat during the “Announce Retreats”
+* If a player announced a retreat during the “Announce Retreats”
 step, but his opponent has no ships remaining in the system,
 the combat immediately ends and the retreat does not occur.
-• To retreat, a player takes all of his ships in the combat that have
+* To retreat, a player takes all of his ships in the combat that have
 a move value and moves them to an adjacent system. That
 player’s fighters and ground forces in the space area of the active
 system that are unable to move or be transported are destroyed.
-• The system that a player’s units retreat to must contain
+* The system that a player’s units retreat to must contain
 one or more of his units, a planet he controls, or both.
 Additionally, the system cannot contain ships controlled by
 another player.
-• If any units successfully retreat and are moved into an
+* If any units successfully retreat and are moved into an
 adjacent system, the player must place a command token
 from his reinforcements in the system to which he retreated.
 If that system already contains one of his command tokens,
 he does not place an additional token there. If the player has
 no command tokens in his reinforcements, he must use one
-from his command sheet instead.
+from his command sheet instead.  
 67.8 After the “Retreat” step, if both players still have ships in the
 active system, they resolve another round of space combat
-beginning with the “Announce Retreats” step.
+beginning with the “Announce Retreats” step.  
 67.9 Space combat ends when only one player—or neither player—
 has a ship in the space area of the active system.
-• “End of combat” and “end of combat round” effects occur
-during the same timing window.
+* “End of combat” and “end of combat round” effects occur
+during the same timing window.  
 67.10 After a combat ends, the player with one or more ships
 remaining in the system is the winner of the combat; the other
 player is the loser of the combat. If neither player has a ship
 remaining, the combat ends in a draw and there is no winner.
-• If the winner of the combat has fighters or ground forces in
+* If the winner of the combat has fighters or ground forces in
 space that exceed his ships’ capacity in the active system, he
 must destroy the excess units of his choice.
 
-Technologies
-79.16 VALEFAR ASSIMILATOR
+## Technologies
+__79.16 VALEFAR ASSIMILATOR__  
 The Nekro Virus faction can use its faction abilities in combination
 with its two “Valefar Assimilator” faction technologies to gain
 faction technologies that have been researched by other players,
-including unit upgrades.
+including unit upgrades.  
 79.17 Basic units printed on faction sheets are not technologies and
-are not eligible targets for “Valefar Assimilator.”
+are not eligible targets for “Valefar Assimilator.”  
 79.18 If a player becomes eliminated while one of his technologies has
 a Valefar Assimilator token on it, the Nekro Virus player places
-that technology in his play area; it is not removed from the game.
+that technology in his play area; it is not removed from the game.  
 79.19 If a Valefar Assimilator token is removed from the Saar “Floating
 Factory” unit upgrade, each of the Nekro Virus’ space docks must
 be placed on an eligible planet he controls in that space dock’s
-system, or the space dock is returned to his reinforcements.
+system, or the space dock is returned to his reinforcements.  
 79.20 If a Valefar Assimilator token is removed from a war sun unit
 upgrade and the Nekro Virus does not have the standard war sun
 unit upgrade, each of Nekro Virus’ war suns are returned to his
-reinforcements.
+reinforcements.  
 79.21 The Nekro Virus may upgrade his units with units of the same
 type (e.g., “dreadnought” or “infantry”) even if their names do not
 match. If the Nekro Virus gains a unit upgrade technology of the
 same unit type as a unit upgrade technology he already has, the
 previous upgrade is removed, and he must use the same Valefar
-Assimilator token that was used to copy the previous upgrade.
+Assimilator token that was used to copy the previous upgrade.  
 79.22 When a Valefar Assimilator token is on a technology, that
 
-Strategic Cards
-Trade: Players chosen by the active player to use this card’s secondary ability without paying for must do it. Afterwards, other players are allowed to use this ability, paying for it with a command token.
+## Strategic Cards
+*__Trade:__* Players chosen by the active player to use this card’s secondary ability without paying for must do it. Afterwards, other players are allowed to use this ability, paying for it with a command token.
 
 
-FAQ
-Q: Can a card (such as a promissory note) with a specified timing
+# FAQ
+__Q:__ Can a card (such as a promissory note) with a specified timing
 of a certain window that is acquired from a transaction during that
-window be played immediately?
-A: Yes. For example, a promissory note with “At the start of your
+window be played immediately?  
+__A:__ Yes. For example, a promissory note with “At the start of your
 turn:” timing may be immediately played if the transaction occurred
 within the “start of turn” timing window.
 
