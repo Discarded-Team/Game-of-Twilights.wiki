@@ -70,7 +70,7 @@ An order of applying is described in Rules Reference TIMING: Players are given r
 
 •In all combats of his turn active player is the attacker. A player, participating in a combat on another player’s turn is the defender. These players are opponents to each other.  
 Space combat is mandatory. Anti-fighter barrage is optional, once a combat, at the beginning of the 1st combat round. Each combat round, before combat rolls step, players have opportunity to announce retreat by  all or some of their forces.  
-(!) Requirement to move ground forces into the space area in order to take them away during retreat is cancelled: retreat is a movement, and, as any movement do, it allows to pick fighters and ground forces freely.
+(!) Requirement to move ground forces into the space area in order to take them away during retreat is **cancelled**: retreat is a movement, and, as any movement do, it allows to pick fighters and ground forces freely.
 
 Invasion is optional.  
 Bombardment occurs optionally, 1 time at the beginning of invasion step. If system contains several planets, player must choose what ships target each of them.   
@@ -87,13 +87,13 @@ Each player may have up to 7 action cards.
 A player can have trade goods and commodities. An amount of commodities is limited by his faction’s value. 
 
 ## Neighborhood and agreements
-Players are considered neighbors if they have their units or planets they control in adjacent systems. Such players can make deals transactions.  
+Players are considered neighbors if they have their units or planets they control in adjacent systems. Such players can make ~~deals~~ transactions.  
 This is expressed in the fact that they can transfer goods or commodities to each other, which immediately turn into trade goods, as well as promissory notes. Either giving or receiving player must be an active player.  
 IMPORTANT: During one transaction, only 1 promissory note can be given by each player. This means that 1 player can transfer 1 to another player only 1 promissory note during 1 turn of the action phase.  
 •During one turn, the active player can conclude a deal only 1 time with each player; this rule will remain at the mercy of the players themselves, as to insert it, we have to create a deal registration interface first.
   
 **_Adjacent_**  
-... The system is not considered neighboring to itself; a planet is adjacent to all systems adjacent to its system, as well as to its own system (this means, in particular, that one of the planets of the system is considered adjacent to its other planets).  
+... The system is not considered neighboring to itself; a planet is adjacent to all systems adjacent to its system, *as well as to its own system* (this means, in particular, that one of the planets of the system is considered adjacent to its other planets).  
 IMPORTANT: Third-party effects use regular adjacency concepts unless otherwise stated; if such an effect is applied against a player who considers systems that are not adjacent by default, being adjacent, this does not give the effect an ability to consider these systems as adjacent.
 
 # Technologies
@@ -109,7 +109,7 @@ _Space cannon, Anti-fighter barrage, Bombardment_ – allow to resolve matching 
 
 IMPORTANT: numerous game effects distinguish dice rolled by different ships, or hits produced by different ships. This means, that all dice should track for which unit they are rolled until being converted into hits, and all hits should track by which ship they are produced until being assigned.
 
-!!! A whole range of situations make players’ actions irreversible: for example, any time when somebody plays an action card. Furthermore, each hit is produced and assigned independently, one by one, with its own time windows. Possibly, players might have access to some ‘planning mode’ when they just mark changes they want to do, but do not apply them and can discard them at any time. Then, those changes are set to apply step by step.
+!!! A whole range of situations make players’ actions irreversible: for example, any time when somebody plays an action card. Furthermore, each hit is produced and assigned independently, one by one, with its own time windows. *Possibly*, players might have access to some ‘planning mode’ when they just mark changes they want to do, but do not apply them and can discard them at any time. Then, those changes are set to apply step by step.
 
 
 # Galactic council
@@ -120,7 +120,7 @@ Voting takes place in a circle, starting with the player to the left of the spea
 Each player in his turn of voting is invited to spend the influence of their planets and choose the option for which he votes. Available voting options are determined by the agenda card. If a player has not spent a single point of influence, he cannot choose a voting option and is considered abstaining. The decision of each player must be taken into account until the end of the consideration of the agenda, as well as the number of votes gained by various options.  
 • If the card requires choosing a planet, players can vote only for planets controlled by players, unless otherwise stated.  
 After consideration of the 2nd agenda, the planets are readied.  
-Looks like planets are being readied twice per round: it means, that each player will be able to use all his influence for voting, with no dependence of how he used his planets previously
+<mark>Looks like planets are being readied twice per round: it means, that each player will be able to use all his influence for voting, with no dependence of how he used his planets previously</mark>
 
 # From Rules Reference:
 
@@ -169,7 +169,7 @@ Gravity Rift: for a ship leaving a gravity rift, a die is thrown right before it
 
 ## Unit Abilities
 *__Anti-firing barrage__* occurs in the corresponding phase of the 1st round of combat. Its roll is called the “anti-fighter barrage roll” and is performed simultaneously by both sides. Effects modifying the results of a combat roll do not affect it. Damage is assigned only to fighters in the active system.  
-*__Bombardment_* - applies at the bombardment step the Invasion. Damage is received only by the ground forces of the defender.  
+*__Bombardment__* - applies at the bombardment step the Invasion. Damage is received only by the ground forces of the defender.  
 *__Planetary shield__* prohibits the use of bombardment against the planet on which it is located; it does not protect against effects of other kind affecting the planet. If units with a planetary shield “are considered to have no planetary shield” (for example, due to the presence of the War Sun), effects associated with the planetary shield, such as “Magen Defense Grid”, cannot be applied.  
 *__Space cannon:__* a player capable of using a space cannon in an active system can do this at the end of a move step, regardless of whether any ships were moved into the system. Application begins with the active player and then in the initiative order. A player who is not active is required to select ships of the active player as his target.  
 *__Sustain Damage:__* Using this ability is not considered to be taking damage; damage is canceled at the cost of the unit becoming damaged. A player can use "sustain damage" ability of their units before starting to assign hits. A unit can use the ability to cancel a hit assigned directly to it. A unit can use the ability to cancel hits made by a roll or effect of any kind, provided that the hit can be assigned to it.
@@ -179,12 +179,12 @@ If the card is attached to a planet card, it remains with this card and passes b
 >Planet cards must exist as certain objects, and attached cards accompany them. When a planet card enters the player’s game zone, the player’s game zone receives a link to the planet card object, giving him access to it, as well as reflecting belonging in the interface. A planet as an object has a link to its planet card.
 
 ## Attributes
-*__Capacity:__* combined capacity of all player’s ships in the system’s space area limits the number of fighters/ground forces that can exist there. Exceeding this value leads to instant destruction of excessing units according to the players decision at any moment, excluding during combat.
+*__Capacity:__* combined capacity of all player’s ships in the system’s space area limits the number of fighters/ground forces that can exist there. Exceeding this value leads to instant destruction of excessing units according to the players decision at any moment, excluding during combat.  
 *__Combat:__* standard record of this attribute should have form X(Y), where omission of Y is treated as Y=1.
 
 
 ## Command Tokens
-If a player should gain a command token, but has no command tokens in his reserve, he cannot gain this token. If a player is instructed to place a command token from his reserve into a system, but he has no command tokens in his reserve, he has to take this token from one of his command pools, unless the target system already contains his command token. If a player is instructed to place a command token into a system already containing his command token, this token is placed into reserve instead, but all the effects of placing a command token into a system still trigger.
+If a player should gain a command token, but has no command tokens in his reserve, he cannot gain this token. If a player is instructed to place a command token from his reserve into a system, but he has no command tokens in his reserve, he has to take this token from one of his command pools, *unless the target system already contains his command token*. If a player is instructed to place a command token into a system already containing his command token, this token is placed into reserve instead, but all the effects of placing a command token into a system still trigger.
 
 ## Commodities and Trade Goods
 Players can trade their commodities before applying an effect causing its replenishment.
@@ -210,7 +210,7 @@ A player who has removed the custodians token from Mekatol Rex is required to la
 >The player who activated Mekatol-Rex, after the move step, is invited to remove the custodians token only if at least 1 unit of his ground forces is in the system. If this is done, the landing menu will open, which cannot be cancelled, while 1 ground forces unit will be ‘freeze’ as a landing. This should be framed as an intervention of the Mecatol-Rex rule into standard commiting mechanics.
 
 ## Deals and Transactions
-Players can make deals at any time regardless of being neighbors. Only transactions, that can be parts of these deals, are restricted by the rules. 
+Players can make deals at any time regardless of being neighbors. Only *transactions*, that can be parts of these deals, are restricted by the rules. 
 
 ## ELIMINATION
 A player who is eliminated is no longer part of the game. 
@@ -408,9 +408,9 @@ Assimilator token that was used to copy the previous upgrade.
 
 
 # FAQ
-__Q:__ Can a card (such as a promissory note) with a specified timing
+__Q:__ *Can a card (such as a promissory note) with a specified timing
 of a certain window that is acquired from a transaction during that
-window be played immediately?  
+window be played immediately?*  
 __A:__ Yes. For example, a promissory note with “At the start of your
 turn:” timing may be immediately played if the transaction occurred
 within the “start of turn” timing window.
