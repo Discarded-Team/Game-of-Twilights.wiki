@@ -2,8 +2,7 @@
 |--- |--------     | ----------------    | --------
 Standard Unit Keywords	|  |	
 Anti-Fighter Barrage	| During the 'Anty-fighter barrage' step of the 1st space combat round, you may roll dice for your 'Anty-fighter barrage' ability. Hits produced can be assigned to fighters only |	Allows to introduce a step of hit-producing dice roll against enemy units |	Anty-fighter barrage (space combat 1st round step)
-Bombardment |	During the 'Bombardment' step of the invasion you may choose a palnet, containing another player's ground forces to roll dice for your 'Bombardment' ability. 
-|	Allows to introduce a step of hit-producing dice roll against enemy units |	Bombardment (invasion step)
+Bombardment |	During the 'Bombardment' step of the invasion you may choose a palnet, containing another player's ground forces to roll dice for your 'Bombardment' ability. |	Allows to introduce a step of hit-producing dice roll against enemy units |	Bombardment (invasion step)
 Planetary Shield |	Prevents players from using 'Bombardment' ability against the planet this unit is lokated on.	| Prevents from using another ability |	Bombardment (invasion step)
 Production |	Allows to execute 'Production' step of the tactical action in the system the unit is lokated in. Limits the maximum number of units to produce in the system. If the unit is lokated on a planet, all ground forces produced must be placed on the same planet. |	Allows to introduce a step of tactical action; limits player capability during this step	| Production (tactical action step)
 Space Cannon |	During the 'Space Cannon' step of the movement you may roll dice for your 'Space Cannon' ability against another player's ships in the active system. |	Allows to introduce a step of hit-producing dice roll against enemy units	| Space cannon offence (movement step)
@@ -61,107 +60,112 @@ Spacial Conduit Cylinder |	You may exhaust this card after you activate a system
 Lazax Gate Folding	| During your tactical actions, if you do not control Mecatol Rex, treat its systems as if it has both an α and β wormhole. |	Temporary changes adjacency |	During your turn
 ||	[Exhaust] ACTION: If you control Mecatol Rex, place 1 infantry from reinforcements on it. |	(nothing special) |	 As an action (exhaustable)
 			
-Faction Abilities	Text	Interpretation	Time of application
-The Arborec 	Mitosis: Your space docks cannot produce infantry.  At the start of the status phase , place 1 infantry from your reinforcements on any planet you control.	Restricts 'Production', using Space Docks; at the start of the status phase calls a men of planets	Production'; Status phase
-The Barony of Letnev	Munitions Reserves: At the start of each round of space combat, you may spend 2 trade goods;  you may re-roll any number of your dice during that combat round.	At the start of a combat round offers to apply; then, offers rerolls during the combat roll step	Start of a space combat round
-	Armada: The maximum number of non-fighter ships you can have in each system is equal to 2 more than the number of tokens in your fleet pool.	Modifies the basic mechanics	Permanent (all fleet owerflow checks)
-The Clan of Saar	Scavenge: After you gain control of a planet, gain 1 trade good.	(nothing special)	After 'Gain control' step
-	Nomadic: You can score objectives even if you do not control the planets in your home system.	Overpasses basic mechanics requirment (this suggests, that all the conditions and requirments must be don in the way, allowing easily deny or overpass them by a side effect)	Permanent (every attempt of scoring objectives)
-The Embers of Muaat	Star Forge: ACTION: Spend 1 token from your strategy pool to place either 2 fighters or 1 destroyer from your reinforcements in a system that contains 1 or more of your war suns.	(mentioned as an available action at the start of each player's turn)	As an action
-	Gashlai Physiology: Your ships can move through supernovas.	Overpasses movement ban; Requires that permitions to enter a system and to pass it through MUST be instructed separately	Move
-The Emirates of Hacan	Masters of Trade: You do not have to spend a command token to resolve the secondary ability of the "Trade" strategy card.	Modifies strategic card instructions	Resolving strategic card secondary ability
-	Guild Ships: You can negotiate transactions with players who are not your neighbor.	Overpasses the restriction over transactions	Permanent
-	Arbiters: When you are negotiating a transaction, action cards can be exchanged as part of that transaction.	Hacan player can give action cards to others; other players can give action cards to Hacan (this also means, that categories available to trade must be done as a list which compound can be modified by an effect)	Permanent
-The Federation of Sol	Orbital Drop: ACTION: Spend 1 token from your strategy pool to place 2 infantry from your reinforcements on 1 planet you control.	Calls a menu of controlled planets	As an action
-	Versatile: When you gain command tokens during the status phase, gain 1 additional command token.	Chnges the number in a basic mechanics	Status phase command tokens gaining
-The Ghosts of Creuss	Quantum Entanglement: You treat all systems that contain either an alpha or beta wormhole as adjacent to each other. Game effects cannot prevent you from using this ability.	Affects groups of adjacency; overpasses any effects that break adjacency	Permanent (all checks of adjacency)
-	Slipstream: During your tactical actions, apply +1 to the move value of each of your ships that starts its movement in your home system  or in a system that contains either an alpha or beta wormhole.	Modifies speed attribute	Move
-	Creuss Gate: When you create the game board, place the Creuss Gate (tile 17) where your home system would normally be placed. The Creuss Gate system is not a home system. Then, place your home system (tile 51) in your play area.	An instruction rather than a effect; matrix of systems must have such dimensions that it's possible to place Kreuss one cell from any starting point	Setup
-The L1Z1X Mindnet	Assimilate: When you gain control of a planet, replace each PDS and space dock that is on that planet with a matching unit from your reinforcements.	Replaces mechanics of taking planet under control	Gain control'
-	Harrow: After each round of ground combat, your ships in the active system may use their Bombardment abilities against your opponent's ground forces on the planet.	Optionally introduces additional steps of bombardment, if this ability can be used	After each round of a ground combat
-The Mentak Coalition	Ambush: At the start of a space combat, you may roll 1 die for each of up to 2 of your cruisers or destroyers in the system.  For each result equal to or greater than that ship's combat value, produce 1 hit; your opponent must assign it to 1 of his ships.	Offers to introduce additional step of hit-rolls	At the start of a combat
-	Pillage: After 1 of your neighbors gains trade goods or resolves a transaction, if he has 3 or more trade goods, you may take 1 of his trade goods or commodities.	Checks neigbourhood; then, if requirments are met, offers to use ability and aks what to take	(in situations mentioned)
-The Naalu Collective	Telepathic: At the end of the strategy phase, place the Naalu "0" token on your strategy card; you are first in initiative order.	Changes the initiative walue; this value is attached to a player, not strategic card	At the end of the strategic phase
-	Foresight: After another player moves ships into a system that contains 1 or more of your ships, you may place 1 token from your strategy pool in an adjacent system that does not contain another player's ships;  move your ships from the active system into that system.	Offers to iinterrupt with a maove of your ships	After another player's move
-The Nekro Virus	Galactic Threat: You cannot vote on agendas.  Once per agenda phase, after an agenda is revealed, you may predict aloud the outcome of that agenda.  If your prediction is correct, gain 1 technology that is owned by a player who voted how you predicted.	Replaces voting (this should be made a general rules mechanicks, as many cards use it)	Agenda phase
-	Technological Singularity: Once per combat, after 1 of your opponent's units is destroyed, you may gain 1 technology that is owned by that player.	Offers a menu of technologies to gain	After a destruction of opponent's unit
-	Propagation: You cannot research technology.  When you would research a technology, gain 3 command tokens instead.	Replaces effect to execute	Permanent (every time you would 'research')
-The Sardakk N'orr	Unrelenting: Apply +1 to the result of each of your unit's combat rolls.	Modifier	Combat rolls
-The Universities of Jol-Nar	Fragile: Apply -1 to the result of each of your unit'scombat rolls.	Modifier	Combat rolls
-	Brilliant: When you spend a command token to resolve the secondary ability of the "Technology" strategy card, you may resolve the primary ability instead.	Replaces effect to execute	Secondary ability of a strategic card
-	Analytical: When you research a technology that is not a unit upgrade technology, you may ignore 1 prerequisite.	Modifies availability of technologies	Research menu
-The Winnu	Blood Ties: You do not have to spend influence to remove the custodians token from Mecatol Rex.	Denies a requirment; player still can remove custodians token only if he has ground forces to drop, and has to do so once he removed the token	After move, while Mecatol-Rex is activated
-	Reclamation: After you resolve a tactical action during which you gained control of Mecatol Rex, you may place 1 PDS and 1 space dock from your reinforcements on Mecatol Rex.	Tactical action seem to have some logs too	After the end of tactical action, if control over Mecatol Rex is taken
-The Xxcha Kingdom	Peace Accords: After you resolve the primary or secondary ability of the "Diplomacy" strategy card, you may gain control of 1 planet other than Mecatol Rex that does not contain any units and is in a system that is adjacent to a planet you control.	Offers menu of planets available	After…
-	Quash: When an agenda is revealed, you may spend 1 token from your strategy pool to discard that agenda and reveal 1 agenda from the top of the deck.  Players vote on this agenda instead.	Interrupts the consequence, then, everything continues	When an agenda is revealed
-The Yin Brotherhood	Indoctrination: At the start of a ground combat, you may spend 2 influence to replace 1 of your opponent's participating infantry with 1 infantry from your reinforcements.	Operates with objects in the certain location	At the start of a ground combat
-	Devotion: After each space battle round, you may destroy 1 of your cruisers or destroyers in the active system to produce 1 hit and assign it to 1 of your opponent's ships in that system.	Offers to apply, then calls mnu of ships to dstroy, then calls a menu of ships to assign hit	After the space combat round
-The Yssaril Tribes	Stall Tactics: ACTION: Discard 1 action card from your hand	Menu of cards to discard	As an action
-	Scheming: When you draw 1 or more action cards, draw 1 additional action card.  Then, choose and discard 1 action card from your hand.	Modifies the basic mechanics	When player draws an action card
-	Crafty: You can have any number of action cards in your hand.  Game effects cannot prevent you from using this ability.	Modifies the basic mechanics; denies any restrictions applied	Permanent
+Faction Abilities |	|    |       |
+----------|--------|------|------|
+Faction  |Text |	Interpretation |	Time of application
+The Arborec |	Mitosis: Your space docks cannot produce infantry.  At the start of the status phase , place 1 infantry from your reinforcements on any planet you control. |	Restricts 'Production', using Space Docks; at the start of the status phase calls a men of planets |	'Production'; Status phase
+The Barony of Letnev |	Munitions Reserves: At the start of each round of space combat, you may spend 2 trade goods;  you may re-roll any number of your dice during that combat round. |	At the start of a combat round offers to apply; then, offers rerolls during the combat roll step	| Start of a space combat round
+||	Armada: The maximum number of non-fighter ships you can have in each system is equal to 2 more than the number of tokens in your fleet pool. |	Modifies the basic mechanics |	Permanent (all fleet owerflow checks)
+The Clan of Saar|	Scavenge: After you gain control of a planet, gain 1 trade good. |	(nothing special) |	After 'Gain control' step
+||	Nomadic: You can score objectives even if you do not control the planets in your home system.|	Overpasses basic mechanics requirment (this suggests, that all the conditions and requirments must be don in the way, allowing easily deny or overpass them by a side effect)	|Permanent (every attempt of scoring objectives)
+The Embers of Muaat |	Star Forge: ACTION: Spend 1 token from your strategy pool to place either 2 fighters or 1 destroyer from your reinforcements in a system that contains 1 or more of your war suns. |	(mentioned as an available action at the start of each player's turn)	|As an action
+||	Gashlai Physiology: Your ships can move through supernovas. |	Overpasses movement ban; Requires that permitions to enter a system and to pass it through MUST be instructed separately |	Move
+The Emirates of Hacan	|Masters of Trade: You do not have to spend a command token to resolve the secondary ability of the "Trade" strategy card.	| Modifies strategic card instructions	|Resolving strategic card secondary ability
+||	Guild Ships: You can negotiate transactions with players who are not your neighbor. |	Overpasses the restriction over transactions	|Permanent
+||	Arbiters: When you are negotiating a transaction, action cards can be exchanged as part of that transaction.	|Hacan player can give action cards to others; other players can give action cards to Hacan (this also means, that categories available to trade must be done as a list which compound can be modified by an effect)	|Permanent
+The Federation of Sol|	Orbital Drop: ACTION: Spend 1 token from your strategy pool to place 2 infantry from your reinforcements on 1 planet you control.	|Calls a menu of controlled planets	|As an action
+||	Versatile: When you gain command tokens during the status phase, gain 1 additional command token.|	Chnges the number in a basic mechanics	|Status phase command tokens gaining
+The Ghosts of Creuss|	Quantum Entanglement: You treat all systems that contain either an alpha or beta wormhole as adjacent to each other. Game effects cannot prevent you from using this ability.|	Affects groups of adjacency; overpasses any effects that break adjacency	| Permanent (all checks of adjacency)
+||	Slipstream: During your tactical actions, apply +1 to the move value of each of your ships that starts its movement in your home system  or in a system that contains either an alpha or beta wormhole. |	Modifies speed attribute |	Move
+||	Creuss Gate: When you create the game board, place the Creuss Gate (tile 17) where your home system would normally be placed. The Creuss Gate system is not a home system. Then, place your home system (tile 51) in your play area. |	An instruction rather than a effect; matrix of systems must have such dimensions that it's possible to place Kreuss one cell from any starting point	| Setup
+The L1Z1X Mindnet	| Assimilate: When you gain control of a planet, replace each PDS and space dock that is on that planet with a matching unit from your reinforcements.	| Replaces mechanics of taking planet under control |	'Gain control'
+||	Harrow: After each round of ground combat, your ships in the active system may use their Bombardment abilities against your opponent's ground forces on the planet. |	Optionally introduces additional steps of bombardment, if this ability can be used	| After each round of a ground combat
+The Mentak Coalition |	Ambush: At the start of a space combat, you may roll 1 die for each of up to 2 of your cruisers or destroyers in the system.  For each result equal to or greater than that ship's combat value, produce 1 hit; your opponent must assign it to 1 of his ships. |	Offers to introduce additional step of hit-rolls |	At the start of a combat
+||	Pillage: After 1 of your neighbors gains trade goods or resolves a transaction, if he has 3 or more trade goods, you may take 1 of his trade goods or commodities.	| Checks neigbourhood; then, if requirments are met, offers to use ability and aks what to take |	(in situations mentioned)
+The Naalu Collective |	Telepathic: At the end of the strategy phase, place the Naalu "0" token on your strategy card; you are first in initiative order. |	Changes the initiative walue; this value is attached to a player, not strategic card	| At the end of the strategic phase
+||	Foresight: After another player moves ships into a system that contains 1 or more of your ships, you may place 1 token from your strategy pool in an adjacent system that does not contain another player's ships;  move your ships from the active system into that system. |	Offers to interrupt with a maove of your ships |	After another player's move
+The Nekro Virus |	Galactic Threat: You cannot vote on agendas.  Once per agenda phase, after an agenda is revealed, you may predict aloud the outcome of that agenda.  If your prediction is correct, gain 1 technology that is owned by a player who voted how you predicted.	| Replaces voting (this should be made a general rules mechanicks, as many cards use it) |	Agenda phase
+||	Technological Singularity: Once per combat, after 1 of your opponent's units is destroyed, you may gain 1 technology that is owned by that player. |	Offers a menu of technologies to gain	| After a destruction of opponent's unit
+||	Propagation: You cannot research technology.  When you would research a technology, gain 3 command tokens instead.	|Replaces effect to execute	|Permanent (every time you would 'research')
+The Sardakk N'orr |	Unrelenting: Apply +1 to the result of each of your unit's combat rolls. |	Modifier	|Combat rolls
+The Universities of Jol-Nar |	Fragile: Apply -1 to the result of each of your unit'scombat rolls.|	Modifier	|Combat rolls
+||	Brilliant: When you spend a command token to resolve the secondary ability of the "Technology" strategy card, you may resolve the primary ability instead. |	Replaces effect to execute |	Secondary ability of a strategic card
+||	Analytical: When you research a technology that is not a unit upgrade technology, you may ignore 1 prerequisite.	|Modifies availability of technologies	|Research menu
+The Winnu |	Blood Ties: You do not have to spend influence to remove the custodians token from Mecatol Rex. |	Denies a requirment; player still can remove custodians token only if he has ground forces to drop, and has to do so once he removed the token	|After move, while Mecatol-Rex is activated
+||	Reclamation: After you resolve a tactical action during which you gained control of Mecatol Rex, you may place 1 PDS and 1 space dock from your reinforcements on Mecatol Rex.	| Tactical action seem to have some logs too |	After the end of tactical action, if control over Mecatol Rex is taken
+The Xxcha Kingdom |	Peace Accords: After you resolve the primary or secondary ability of the "Diplomacy" strategy card, you may gain control of 1 planet other than Mecatol Rex that does not contain any units and is in a system that is adjacent to a planet you control. |	Offers menu of planets available |	After…
+||	Quash: When an agenda is revealed, you may spend 1 token from your strategy pool to discard that agenda and reveal 1 agenda from the top of the deck.  Players vote on this agenda instead. |	Interrupts the consequence, then, everything continues |	When an agenda is revealed
+The Yin Brotherhood |	Indoctrination: At the start of a ground combat, you may spend 2 influence to replace 1 of your opponent's participating infantry with 1 infantry from your reinforcements. |	Operates with objects in the certain location |	At the start of a ground combat
+||	Devotion: After each space battle round, you may destroy 1 of your cruisers or destroyers in the active system to produce 1 hit and assign it to 1 of your opponent's ships in that system. |	Offers to apply, then calls menu of ships to dstroy, then calls a menu of ships to assign hit |	After the space combat round
+The Yssaril Tribes |	Stall Tactics: ACTION: Discard 1 action card from your hand |	Menu of cards to discard |	As an action
+||	Scheming: When you draw 1 or more action cards, draw 1 additional action card.  Then, choose and discard 1 action card from your hand. |	Modifies the basic mechanics |	When player draws an action card
+||	Crafty: You can have any number of action cards in your hand.  Game effects cannot prevent you from using this ability. |	Modifies the basic mechanics; denies any restrictions applied |	Permanent
 			
-Generic Unit Abilities			
-War Sun	Other players units in a war sun's system lose their planetary shield	An ability-consuderung system should work this way, so that an ability can be 'crossed out', with reference to the inflicting effect; then, as an effect is no longer present, an ability should be 'restored'	Permanent (each time 'planetary shield' ability presence is checked
-Dreadnought II	"Direct Hit" cards cannot target this type of ship.	Dreadnoughts II, using their 'sustain damage' ability, do not count as eligible targets for 'direct hit'; this feature specificly 'knows' about 'direct hit' card existance	Each time ships use 'sustain damage' ability, as targets for 'direct hit' cards determine
-Fighter	Fighters must be accompanied by a ship with capacity or a space dock. 	Possibly, quick fleet limit checks should be carried out after any changes in corresponding systems. Fighters should be marked as units with exceptions against these rules, thus, logics searches for their specific rules and ignores them while checking fleet limit. Then, capacity limit check is carried out specifically for figters and ground forces. In case of one's fleet pool decreas, such checks initiate in every system with this player's ships.	On each fleet check
-Fighter II	Fighter IIs can move on their own, but if they do not count against another unit's capacity they count against your fleet limit.	Ground forces, then fighters count against capacity. Fighters that exceed capacity do not overflow capacity limit; instead they count against fleet limit. If there is too much of them, player will receive 'fleet limit overflow' vtssage and menu	On each fleet check
-Infantry	When not on a planet infantry units must be accompanied by a unit with capacity. 	They participate in fleet checks, as fighters do	On each fleet check
-Infantry II	After this unit is destroyed in combat roll 1 die. On a result of 6 or greater place this unit on a planet you control in your home system at the start of your next turn.	Unts that 'survive' this way should be kept in some 'buffer' with a mark remaining when this 'buffer' capacity should be placed on board. At this moment, a menu will require a player to choose eludgible planets for each unit in the buffer, if there is at least one elidgible planet (otherwise, they are destroyed)	When this unit is destroyed
-Space Dock	Up to 3 fighters per space dock in a system a space dock is in do not count towards that system's fleet capacity.	It is treated as providing capacity that can be occupied only by fighters	On each fleet check
-	Production (Planet +2)	Ithis unit has a Production ability	Production
-Space Dock II	Up to 3 fighters per space dock in a system a space dock is in do not count towards that system's fleet capacity.	It is treated as providing capacity that can be occupied only by fighters	On each fleet check
-	Production (Planet +4)	Ithis unit has a Production ability	Production
+Generic Unit Abilities	| | | |
+--------------|------|-----|----|	
+War Sun	| Other players units in a war sun's system lose their planetary shield	| An ability-consuderung system should work this way, so that an ability can be 'crossed out', with reference to the inflicting effect; then, as an effect is no longer present, an ability should be 'restored'	| Permanent (each time 'planetary shield' ability presence is checked
+Dreadnought II	| "Direct Hit" cards cannot target this type of ship. |	Dreadnoughts II, using their 'sustain damage' ability, do not count as eligible targets for 'direct hit'; this feature specificly 'knows' about 'direct hit' card existance |	Each time ships use 'sustain damage' ability, as targets for 'direct hit' cards determine
+Fighter |	Fighters must be accompanied by a ship with capacity or a space dock. |	Possibly, quick fleet limit checks should be carried out after any changes in corresponding systems. Fighters should be marked as units with exceptions against these rules, thus, logics searches for their specific rules and ignores them while checking fleet limit. Then, capacity limit check is carried out specifically for figters and ground forces. In case of one's fleet pool decreas, such checks initiate in every system with this player's ships. |	On each fleet check
+Fighter II |	Fighter IIs can move on their own, but if they do not count against another unit's capacity they count against your fleet limit. |	Ground forces, then fighters count against capacity. Fighters that exceed capacity do not overflow capacity limit; instead they count against fleet limit. If there is too much of them, player will receive 'fleet limit overflow' message and menu |	On each fleet check
+Infantry |	When not on a planet infantry units must be accompanied by a unit with capacity. |	They participate in fleet checks, as fighters do |	On each fleet check
+Infantry II |	After this unit is destroyed in combat roll 1 die. On a result of 6 or greater place this unit on a planet you control in your home system at the start of your next turn. |	Unts that 'survive' this way should be kept in some 'buffer' with a mark remaining when this 'buffer' capacity should be placed on board. At this moment, a menu will require a player to choose elidgible planets for each unit in the buffer, if there is at least one elidgible planet (otherwise, they are destroyed) |	When this unit is destroyed
+Space Dock |	Up to 3 fighters per space dock in a system a space dock is in do not count towards that system's fleet capacity. |	It is treated as providing capacity that can be occupied only by fighters |	On each fleet check
+||	Production (Planet +2) |	This unit has a Production ability |	Production
+Space Dock II |	Up to 3 fighters per space dock in a system a space dock is in do not count towards that system's fleet capacity. |	It is treated as providing capacity that can be occupied only by fighters |	On each fleet check
+||	Production (Planet +4) |	This unit has a Production ability |	Production
 			
-Faction-Specific Units Abilities			
-Letani Warrior I	Production 1	Ithis unit has a Production ability	Production
-Letani Warrior II	After this unit is destroyed in combat roll 1 die. On a result of 6 or greater place this unit on a planet you control in your home system at the start of your next turn.	The same as for Infantry II	When this unit is destroyed
-	Production 2	Ithis unit has a Production ability	Production
-Floating Factory	The Floating Factory is placed in a space area instead of on a planet. This unit may move and retreat as if it were a ship. This unit is destroyed if it is blockaded.	Alters location requirments, becomes elidgible to move; however, this unit is still considered being a structure. Thus, ships, excluding fighters, are able to move by default, while other units are not, but this can be altered.	Permanent
-	Production 5	Ithis unit has a Production ability	Production
-Floating Factory II	The Floating Factory is placed in a space area instead of on a planet. This unit may move and retreat as if it were a ship. This unit is destroyed if it is blockaded.	(described above)	Permanent
-	Production 7'	Ithis unit has a Production ability	Production
-Spec Ops II	After this unit is destroyed in combat roll 1 die. On a result of 5 or greater place this unit on a planet you control in your home system at the start of your next turn.	The same as for Infantry II	When this unit is destroyed
-Hybrid Crystal Fighter II	Hybrid Crystal Fighter IIs can move on their own, but if they do not count against another unit's capacity they count against your fleet limit.	The same as regular Fighter II, but with different count against fleet limit	On each fleet check
-Exotrireme II	After a round of space comat, you may destroy this unit to destroy up to 2 ships in this system.	Allows to use this ability; then, opens a menu for choosing ships to destroy	After each round of space combat
+Faction-Specific Units Abilities | | | |
+-----|-----|----|----|			
+Letani Warrior I |	Production 1 |	This unit has a Production ability |	Production
+Letani Warrior II |	After this unit is destroyed in combat roll 1 die. On a result of 6 or greater place this unit on a planet you control in your home system at the start of your next turn. |	The same as for Infantry II |	When this unit is destroyed
+||	Production 2 |	This unit has a Production ability |	Production
+Floating Factory |	The Floating Factory is placed in a space area instead of on a planet. This unit may move and retreat as if it were a ship. This unit is destroyed if it is blockaded. |	Alters location requirments, becomes elidgible to move; however, this unit is still considered being a structure. Thus, ships, excluding fighters, are able to move by default, while other units are not, but this can be altered. |	Permanent
+||	Production 5 |	This unit has a Production ability |	Production
+Floating Factory II |	The Floating Factory is placed in a space area instead of on a planet. This unit may move and retreat as if it were a ship. This unit is destroyed if it is blockaded. |	(described above) |	Permanent
+||	Production 7 |	This unit has a Production ability |	Production
+Spec Ops II |	After this unit is destroyed in combat roll 1 die. On a result of 5 or greater place this unit on a planet you control in your home system at the start of your next turn. |	The same as for Infantry II |	When this unit is destroyed
+Hybrid Crystal Fighter II |	Hybrid Crystal Fighter IIs can move on their own, but if they do not count against another unit's capacity they count against your fleet limit. |	The same as regular Fighter II, but with different count against fleet limit |	On each fleet check
+Exotrireme II |	After a round of space comat, you may destroy this unit to destroy up to 2 ships in this system. |	Allows to use this ability; then, opens a menu for choosing ships to destroy |	After each round of space combat
 			
-Flagships Abilities			
-Duha Menaimon	After you activate this system, you may produce up to 5 units in this system.	Allows to imply 'production' mechanics, treating as if Production=5	After activating a system where this ship locates
-	Sustain Damage		
-Arc Secundus	Other players' units in this system lose planetary shield. 	Acts just as War Sun	
-	At the start of each space combat round, repair this ship.	Checks if this ship Is damaged, then, repairs it (uses 'repair' basic function)	At the start of each combat round
-	Bombardment 5 (x3)		
-	Sustain Damage		
-Son of Ragh	Anti-Fighter Barrage 6 (x4)		
-	Sustain Damage		
-The Inferno	Action: Spend 1 token from your strategy pool to place 1 cruiser in this unit's system.	Adds another action option (it means, a presence of this ship globally affects player's options)	As an action
-	Sustain Damage		
-Wrath of Kenara	After you roll a die during space combat in this system, you may spend 1 trade good to apply +1 to the result.	Offers to use this capability	After each combat die roll
-	Sustain Damage		
-Genesis	At the end of the status phase, place 1 infantry from your reinforcements in this system's space area.	(nothing spetial)	At the start of the status phase
-	Sustain Damage		
-Hil Colish	This ship's system contains a delta wormhole. During movement, this ship may move before or after your other ships.	Each system has a list of space objects they contain, which can be both planets or anomalies. Those lists are generally pre-determined, but there should be an option to edit this list, espetially, temporary. If this ship's movement is planned, the player is asked to move it immediately. In this case, all other planned movements legitimity is checked again, and wormhole arrangement is adjusted.	Permanent
-	Sustain Damage		
-[0.0.1]	During a space combat, hits produced by this ship and by your dreadnoughts in this system must be assigned to non-fighter ships if able.	As mentioned, hits should be able to track which ship has produced them	Assign hits step of each space combat round
-	Sustain Damage		
-Fourth Moon	Other players' ships in this system cannot use sustain damage.	Bloks other units' (active) ability: a player won't be offered to use it. (correct interpretation requires to clarify how exactli 'sustain damage' is applied)	Permanent
-	Sustain Damage		
-Matriarch	During an invasion in this system, you may commit fighters to planets as if they were ground forces. When combat ends, return those units to the space area.	At commiting ground forces menu player sees fighters alongside his ground forces ang can select them to drop; adds an effect to the end of the ground combat: all remaining fighters return into the space area	Commiting ground forces step
-	Sustain Damage		
-The Alastor	At the start of a space combat, choose any number of your ground forces in this system to participate in that combat as if they were ships.	Allows to choose ground forces to participate in the space combat; a menu allows to choose which ground forces to involve into the combat. Those forces involved a treated being ships for the purposes of all other effects	At the start of a space combat
-	Sustain Damage		
-C'Morran N'orr	Apply +1 to the result of each of your other ship's combat rolls in this system.	Modifier	Combat rolls
-	Sustain Damage		
-J.N.S. Hylarim	When making a combat roll for this ship, each result of a 9 or 10, before applying modifiers, produces 2 additional hits.	Checks the result rolled before applying modifiers; then, produces additional hits to the hit pool. This means that effects should be able to introduce between dice rolls and modifier applications.	This ship's combat roll
-	Sustain Damage		
-Salai Sai Corian	When this unit makes a combat roll, it rolls a number of dice equal to the number of your opponent's non-fighter ships in this system.	The 'Y' value of this ship's combat attribute isconsidered variable; or just each its roll is regulated by a special effect	This ship's combat roll?
-	Sustain Damage		
-Loncarra Ssodu	You may use this unit's space cannon against ships that are in adjacent systems.	Assumed having 'deep space cannon' (?) aniway, its ability should work in the same manner	Space cannon offence'
-	Space Cannon 5 (x3)		
-	Sustain Damage		
-Van Hauge	When this ship is destroyed, destroy all ships in this system.	(Immediate, directly triggered effect)	When this ship is destroyed
-	Sustain Damage		
-Y'sia Y'ssrila	This ship can move through systems that contain other player's ships.	This means, that it's not enoug to record movement-ban-denial effect into the faction's capabilities; not only whole faction, but even a certain ship can have it	This ship's movement
-	Sustain Damage		
+Flagships Abilities | | | |
+-----|-------|------|-----|			
+Duha Menaimon |	After you activate this system, you may produce up to 5 units in this system. |	Allows to imply 'production' mechanics, treating as if Production=5 |	After activating a system where this ship locates
+||	Sustain Damage
+Arc Secundus |	Other players' units in this system lose planetary shield. |	Acts just as War Sun | |	
+||	At the start of each space combat round, repair this ship. |	Checks if this ship Is damaged, then, repairs it (uses 'repair' basic function) |	At the start of each combat round
+||	Bombardment 5 (x3)		
+||	Sustain Damage		
+Son of Ragh |	Anti-Fighter Barrage 6 (x4)		
+||	Sustain Damage		
+The Inferno |	Action: Spend 1 token from your strategy pool to place 1 cruiser in this unit's system. |	Adds another action option (it means, a presence of this ship globally affects player's options) |	As an action
+||	Sustain Damage		
+Wrath of Kenara |	After you roll a die during space combat in this system, you may spend 1 trade good to apply +1 to the result. |	Offers to use this capability |	After each combat die roll
+||	Sustain Damage		
+Genesis |	At the end of the status phase, place 1 infantry from your reinforcements in this system's space area. |	(nothing spetial) |	At the start of the status phase
+||	Sustain Damage		
+Hil Colish |	This ship's system contains a delta wormhole. During movement, this ship may move before or after your other ships. |	Each system has a list of space objects they contain, which can be both planets or anomalies. Those lists are generally pre-determined, but there should be an option to edit this list, espetially, temporary. If this ship's movement is planned, the player is asked to move it immediately. In this case, all other planned movements legitimity is checked again, and wormhole arrangement is adjusted. |	Permanent
+||	Sustain Damage		
+[0.0.1] |	During a space combat, hits produced by this ship and by your dreadnoughts in this system must be assigned to non-fighter ships if able. |	As mentioned, hits should be able to track which ship has produced them |	Assign hits step of each space combat round
+||	Sustain Damage		
+Fourth Moon |	Other players' ships in this system cannot use sustain damage. |	Bloks other units' (active) ability: a player won't be offered to use it. (correct interpretation requires to clarify how exactli 'sustain damage' is applied) |	Permanent
+||	Sustain Damage		
+Matriarch |	During an invasion in this system, you may commit fighters to planets as if they were ground forces. When combat ends, return those units to the space area. |	At commiting ground forces menu player sees fighters alongside his ground forces ang can select them to drop; adds an effect to the end of the ground combat: all remaining fighters return into the space area |	Commiting ground forces step
+||	Sustain Damage		
+The Alastor |	At the start of a space combat, choose any number of your ground forces in this system to participate in that combat as if they were ships. |	Allows to choose ground forces to participate in the space combat; a menu allows to choose which ground forces to involve into the combat. Those forces involved a treated being ships for the purposes of all other effects |	At the start of a space combat
+||	Sustain Damage		
+C'Morran N'orr |	Apply +1 to the result of each of your other ship's combat rolls in this system. |	Modifier |	Combat rolls
+||	Sustain Damage		
+J.N.S. Hylarim |	When making a combat roll for this ship, each result of a 9 or 10, before applying modifiers, produces 2 additional hits. |	Checks the result rolled before applying modifiers; then, produces additional hits to the hit pool. This means that effects should be able to introduce between dice rolls and modifier applications. |	This ship's combat roll
+||	Sustain Damage		
+Salai Sai Corian |	When this unit makes a combat roll, it rolls a number of dice equal to the number of your opponent's non-fighter ships in this system. |	The 'Y' value of this ship's combat attribute isc onsidered variable; or just each its roll is regulated by a special effect |	This ship's combat roll?
+||	Sustain Damage		
+Loncarra Ssodu |	You may use this unit's space cannon against ships that are in adjacent systems. |	Assumed having 'deep space cannon' (?) aniway, its ability should work in the same manner |	'Space cannon offence'
+||	Space Cannon 5 (x3)		
+||	Sustain Damage		
+Van Hauge |	When this ship is destroyed, destroy all ships in this system. |	(Immediate, directly triggered effect) |	When this ship is destroyed
+||	Sustain Damage		
+Y'sia Y'ssrila |	This ship can move through systems that contain other player's ships. |	This means, that it's not enoug to record movement-ban-denial effect into the faction's capabilities; not only whole faction, but even a certain ship can have it |	This ship's movement
+||	Sustain Damage		
 			
 Action Cards			
 Ancient Burial Sites	At the start of the agenda phase: Choose 1 player. Exhaust each cultural planet owned by that player.	Allows menu of players; then, performs an immediate effect	At the start of the agenda phase:
@@ -289,8 +293,6 @@ Anti-Intellectual Revolution	At the start of the next strategy phase each player
 Representative Government	At the start of the next strategy phase, each player that voted "Against" exhausts all of his cultural planets.		
 Arms Reduction	At the start of the next strategy phase, each player exhausts each of their planets with a technology specialty.		
 New Constitution	Discard all laws in play. Exhaust all home systems next strategy phase.		
-			
-			
 			
 			
 			
